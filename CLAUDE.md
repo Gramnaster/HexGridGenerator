@@ -62,9 +62,10 @@ dead weight, since `.claude/rules/*.md` load into every session automatically. W
   `packages.md`, `agents.md`, `testing.md` (testing.md rewritten to assume a dependency-free
   Core library, not `WebApplicationFactory`/Testcontainers)
 - `agents/`: `build-error-resolver`, `code-reviewer`, `refactor-cleaner` (stack-agnostic)
-- `skills/`: `modern-csharp`, `project-structure`, `de-sloppify`, `convention-learner`,
-  `health-check`, `outdated`, `instinct-system`, `checkpoint`, `wrap-up`, `build-fix`,
-  `code-review`
+- `skills/`: `checkpoint`, `wrap-up`. The generic C# kit (`modern-csharp`,
+  `project-structure`, `de-sloppify`, `convention-learner`, `health-check`, `outdated`,
+  `instinct-system`, `build-fix`, `code-review`) moved to `~/.claude/skills` on 2026-11-28
+  so one copy serves every project.
 - `knowledge/`: `common-antipatterns.md`, `dotnet-whats-new.md`, `decisions/template.md`
 
 Don't run `/dotnet-init` on this project. Its project-type detection has no branch for a
