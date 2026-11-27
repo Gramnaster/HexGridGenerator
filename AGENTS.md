@@ -1,6 +1,6 @@
 # HexGrid Generator
 
-A Windows desktop utility (WinForms, .NET 10) that produces publication-quality hex or square
+A Windows desktop utility (WinForms, .NET 11) that produces publication-quality hex or square
 grid overlays for map art: transparent PNG or SVG, dropped onto artwork made elsewhere. It is a
 grid generator, not a map editor: geometric correctness of the grid comes before every other
 concern. Full behavioural spec is in `README.md`; do not restate it here. Read it before
@@ -17,8 +17,8 @@ that boundary when touching `GridSettings`, `RelabelledPropertyDescriptor` or
 
 ```
 src/
-  HexGrid.Core/   net10.0            geometry, labelling, SVG. No Windows dependency.
-  HexGrid.App/    net10.0-windows    WinForms shell: PropertyGrid + live preview + export.
+  HexGrid.Core/   net11.0            geometry, labelling, SVG. No Windows dependency.
+  HexGrid.App/    net11.0-windows    WinForms shell: PropertyGrid + live preview + export.
 ```
 
 `HexGrid.Core` uses only the BCL (`System.Drawing.Primitives`, `System.ComponentModel`,

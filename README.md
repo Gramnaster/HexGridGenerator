@@ -154,13 +154,13 @@ File names come from the **Filename pattern** setting. Available tokens:
 
 ## Building from source
 
-You need the .NET 10 SDK. The app uses no NuGet packages.
+You need the .NET 11 SDK. The app uses no NuGet packages.
 
 Open `HexGridGenerator.sln` in Visual Studio and run `HexGrid.App`, or use one of the scripts:
 
 | Script | Output | Needs |
 | --- | --- | --- |
-| `build.cmd` | `publish\HexGridGenerator.exe`, about 280 KB | .NET 10 Desktop Runtime |
+| `build.cmd` | `publish\HexGridGenerator.exe`, about 280 KB | .NET 11 Desktop Runtime |
 | `build-standalone.cmd` | `publish-standalone\HexGridGenerator.exe`, about 47 MB | nothing |
 
 The standalone build is the one attached to GitHub releases.
